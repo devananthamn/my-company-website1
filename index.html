@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AuroCraft Digital | Premium Web Design & Development Agency</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="AuroCraft Digital is a premium freelance web development agency. We craft high-performance, glassmorphic, interactive, and custom-tailored websites designed to scale your business.">
+  <meta name="keywords" content="web development, freelance agency, premium websites, web design, UI/UX, SaaS dashboards, e-commerce, custom web apps">
+  <meta name="author" content="AuroCraft Digital">
+  
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="AuroCraft Digital | Custom Web Design & Development">
+  <meta property="og:description" content="We turn your business vision into premium, interactive web experiences. Get a live project estimate with our budget calculator!">
+  <meta property="og:type" content="website">
+  
+  <!-- Favicon / Brand Style -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='url(%23g)'/><defs><linearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'><stop offset='0%25' stop-color='%238b5cf6'/><stop offset='100%25' stop-color='%2306b6d4'/></linearGradient></defs><polygon points='30,25 70,25 50,75' fill='%23fff'/></svg>">
+  
+  <!-- Icon Fonts -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container">
+      <a href="#hero" class="logo" id="logo-link">
+        <div class="logo-icon"></div>
+        <span>AuroCraft<span class="gradient-text">.</span></span>
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#services" class="nav-link">Services</a>
+        <a href="connect.html" target="_blank" class="nav-link">Contact</a>
+        <a href="#process" class="nav-link">Process</a>
+        <a href="#portfolio" class="nav-link">Work</a>
+      </nav>
+      
+      <div class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu" role="button">
+        <i class="ri-menu-4-line"></i>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="hero">
+    <!-- Interactive Canvas Particles Background -->
+    <canvas class="hero-canvas" id="hero-canvas"></canvas>
+    
+    <div class="hero-glow-1"></div>
+    <div class="hero-glow-2"></div>
+    
+    <div class="container">
+      <div class="hero-content reveal">
+        <span class="badge">Next-Gen Web Experiences</span>
+        <h1>We Build Websites That <span class="gradient-text">Command Attention</span></h1>
+        <p>AuroCraft Digital creates modern, fast, and user-friendly websites for businesses. Whether you need a company website, an online store, or a web application, we design and develop solutions that look great and perform well.</p>
+        
+        <div class="hero-buttons">
+          <a href="connect.html" target="_blank" class="btn btn-primary" id="hero-cta-contact">
+            Launch Your Project <i class="ri-arrow-right-line"></i>
+          </a>
+          <a href="#portfolio" class="btn btn-secondary" id="hero-cta-portfolio">
+            View Our Work <i class="ri-gallery-line"></i>
+          </a>
+        </div>
+        
+
+      </div>
+      
+      <div class="hero-visual reveal reveal-delay-2">
+        <div class="hero-visual-frame">
+          <div class="orbit-system">
+            <div class="orbit-center">
+              <i class="ri-flashlight-line"></i>
+            </div>
+            
+            <div class="orbit orbit-1">
+              <div class="orbit-node node-html" title="HTML5 & Semantic Markup"><i class="ri-html5-fill"></i></div>
+              <div class="orbit-node node-css" title="CSS3 & Animations"><i class="ri-css3-fill"></i></div>
+              <div class="orbit-node node-js" title="Modern ES6+ JavaScript"><i class="ri-javascript-fill"></i></div>
+            </div>
+            
+            <div class="orbit orbit-2">
+              <div class="orbit-node node-api" title="API integrations"><i class="ri-code-s-slash-line"></i></div>
+              <div class="orbit-node node-figma" title="Figma UI/UX Design"><i class="ri-shapes-line"></i></div>
+              <div class="orbit-node node-db" title="Database & CMS Systems"><i class="ri-database-2-line"></i></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge">Our Services</span>
+        <h2>Our Services</h2>
+        <p>We design and build modern websites and web applications that are fast, responsive, and built for real business needs.</p>
+      </div>
+      
+      <div class="services-grid">
+        <!-- Service 1 -->
+        <div class="service-card glass-card reveal">
+          <div class="service-card-content">
+            <div class="service-icon"><i class="ri-pages-line"></i></div>
+            <h3>Web Design</h3>
+            <p>We create modern, responsive websites including landing pages, portfolios, and business websites with a focus on clean UI and user experience.</p>
+            <a href="connect.html" target="_blank" class="service-link">Inquire Design <i class="ri-arrow-right-s-line"></i></a>
+          </div>
+        </div>
+        
+        <!-- Service 2 -->
+        <div class="service-card glass-card reveal reveal-delay-1">
+          <div class="service-card-content">
+            <div class="service-icon"><i class="ri-terminal-window-line"></i></div>
+            <h3>Web Development</h3>
+            <p>We build full-stack web applications with features like authentication, dashboards, and database integration using modern technologies.</p>
+            <a href="connect.html" target="_blank" class="service-link">Inquire Development <i class="ri-arrow-right-s-line"></i></a>
+          </div>
+        </div>
+        
+        <!-- Service 3 -->
+        <div class="service-card glass-card reveal reveal-delay-2">
+          <div class="service-card-content">
+            <div class="service-icon"><i class="ri-shopping-bag-3-line"></i></div>
+            <h3>E-Commerce Solutions</h3>
+            <p>We develop online stores with product management, cart systems, and secure checkout flows optimized for conversions.</p>
+            <a href="connect.html" target="_blank" class="service-link">Inquire E-Commerce <i class="ri-arrow-right-s-line"></i></a>
+          </div>
+        </div>
+        
+        <!-- Service 4 -->
+        <div class="service-card glass-card reveal reveal-delay-3">
+          <div class="service-card-content">
+            <div class="service-icon"><i class="ri-pulse-line"></i></div>
+            <h3>Website Optimization</h3>
+            <p>We improve website performance by optimizing speed, fixing technical issues, and improving SEO and usability.</p>
+            <a href="connect.html" target="_blank" class="service-link">Request Optimization <i class="ri-arrow-right-s-line"></i></a>
+          </div>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="service-card glass-card reveal">
+          <div class="service-card-content">
+            <div class="service-icon"><i class="ri-pantone-line"></i></div>
+            <h3>UI/UX Design</h3>
+            <p>We design user-friendly interfaces with a focus on usability, accessibility, and clean visual structure to improve user experience and engagement.</p>
+            <a href="connect.html" target="_blank" class="service-link">Request Design <i class="ri-arrow-right-s-line"></i></a>
+          </div>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="service-card glass-card reveal reveal-delay-1">
+          <div class="service-card-content">
+            <div class="service-icon"><i class="ri-customer-service-2-line"></i></div>
+            <h3>Maintenance & Support</h3>
+            <p>We provide ongoing website maintenance, bug fixes, updates, and performance monitoring to ensure your website runs smoothly.</p>
+            <a href="connect.html" target="_blank" class="service-link">Get Support <i class="ri-arrow-right-s-line"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS SECTION -->
+  <section class="process" id="process">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge">Working Process</span>
+        <h2>How We Bring Your Vision To Life</h2>
+        <p>Our structured process keeps you aligned at every milestone, ensuring we deliver a high-performing website on time and within scope.</p>
+      </div>
+      
+      <div class="timeline">
+        <!-- Step 1 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-number">01</div>
+            <h3>Discovery & Planning</h3>
+            <p>We define your business goals and audience needs to map out a clear roadmap and intuitive website structure.</p>
+          </div>
+        </div>
+        
+        <!-- Step 2 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-number">02</div>
+            <h3>UI/UX Design</h3>
+            <p>We design modern, premium visuals in Figma, crafting layouts, color systems, and interactions that reflect your brand identity.</p>
+          </div>
+        </div>
+        
+        <!-- Step 3 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-number">03</div>
+            <h3>Development</h3>
+            <p>We transform the approved designs into a fast, secure website with clean, mobile-responsive code built for all devices.</p>
+          </div>
+        </div>
+        
+        <!-- Step 4 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-number">04</div>
+            <h3>Testing & Launch</h3>
+            <p>We rigorously test for speed, compatibility, and search optimization before launching your site on secure, high-speed hosting.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO SECTION -->
+  <section class="portfolio" id="portfolio">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge">Portfolio</span>
+        <h2>Our Recent Projects</h2>
+        <p>Explore high-performance websites, business systems, and digital solutions crafted from scratch for clients worldwide. We focus on performance, scalability, and modern user experiences.</p>
+      </div>
+      
+      <div class="portfolio-filters reveal">
+        <button class="filter-btn active" data-filter="all" id="filter-all">All Solutions</button>
+        <button class="filter-btn" data-filter="dashboard" id="filter-dash">Business Systems</button>
+        <button class="filter-btn" data-filter="ecommerce" id="filter-shop">Websites & E-Commerce</button>
+      </div>
+      
+      <div class="portfolio-grid">
+        <!-- Project 1: Hostel Mess Management System -->
+        <article class="portfolio-card glass-card reveal" data-category="dashboard" id="proj-mess-system">
+          <div class="portfolio-preview">
+            <div class="browser-frame">
+              <div class="browser-header">
+                <span class="browser-dot"></span>
+                <span class="browser-dot"></span>
+                <span class="browser-dot"></span>
+                <div class="browser-address">mess-manager.aurocraft.net</div>
+              </div>
+              <div class="browser-content">
+                <div class="mockup-dashboard">
+                  <div class="mockup-sidebar">
+                    <div class="mockup-side-item active"></div>
+                    <div class="mockup-side-item"></div>
+                    <div class="mockup-side-item"></div>
+                    <div class="mockup-side-item"></div>
+                  </div>
+                  <div class="mockup-main">
+                    <div class="mockup-nav">
+                      <div class="mockup-bar" style="width: 80px;"></div>
+                      <div class="mockup-profile"></div>
+                    </div>
+                    <div class="mockup-grid">
+                      <div class="mockup-card">
+                        <div class="mockup-bar" style="width: 25px;"></div>
+                        <div class="mockup-bar" style="width: 15px; height: 5px;"></div>
+                      </div>
+                      <div class="mockup-card">
+                        <div class="mockup-bar" style="width: 20px;"></div>
+                        <div class="mockup-bar" style="width: 30px; height: 5px;"></div>
+                      </div>
+                      <div class="mockup-card">
+                        <div class="mockup-bar" style="width: 35px;"></div>
+                        <div class="mockup-bar" style="width: 10px; height: 5px;"></div>
+                      </div>
+                    </div>
+                    <div class="mockup-chart-container">
+                      <div class="mockup-chart-bar"></div>
+                      <div class="mockup-chart-bar"></div>
+                      <div class="mockup-chart-bar"></div>
+                      <div class="mockup-chart-bar"></div>
+                      <div class="mockup-chart-bar"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <div class="portfolio-tags">
+              <span class="portfolio-tag">Dashboard</span>
+              <span class="portfolio-tag">SaaS</span>
+              <span class="portfolio-tag">Automation</span>
+            </div>
+            <h3>Hostel Mess Management System</h3>
+            <p>A complete web-based hostel mess management system designed to automate daily operations such as student registration, meal tracking, attendance-based billing, and expense management. The platform improves efficiency and minimizes manual calculation errors.</p>
+            
+            <div class="portfolio-features">
+              <h4>Key Deliverables:</h4>
+              <ul class="features-list">
+                <li><i class="ri-checkbox-circle-fill"></i> Student Registration</li>
+                <li><i class="ri-checkbox-circle-fill"></i> Meal Tracking</li>
+                <li><i class="ri-checkbox-circle-fill"></i> Attendance Billing</li>
+                <li><i class="ri-checkbox-circle-fill"></i> Expense Management</li>
+                <li><i class="ri-checkbox-circle-fill"></i> Admin Dashboard</li>
+                <li><i class="ri-checkbox-circle-fill"></i> Database Management</li>
+              </ul>
+            </div>
+
+            <div class="portfolio-tech-stack">
+              <span class="tech-badge">NodeJS</span>
+              <span class="tech-badge">SQL Database</span>
+              <span class="tech-badge">HTML5/CSS3</span>
+              <span class="tech-badge">REST API</span>
+            </div>
+
+            <div class="portfolio-actions">
+              <a href="connect.html" target="_blank" class="btn btn-primary">Build Similar System</a>
+            </div>
+          </div>
+        </article>
+        
+        <!-- Project 2: Restaurant Website & Ordering -->
+        <article class="portfolio-card glass-card reveal reveal-delay-1" data-category="ecommerce" id="proj-restaurant-order">
+          <div class="portfolio-preview">
+            <div class="browser-frame">
+              <div class="browser-header">
+                <span class="browser-dot"></span>
+                <span class="browser-dot"></span>
+                <span class="browser-dot"></span>
+                <div class="browser-address">local-eats-menu.com</div>
+              </div>
+              <div class="browser-content">
+                <div class="mockup-ecommerce">
+                  <div class="mockup-e-header">
+                    <div class="mockup-e-logo">EATS</div>
+                    <div class="mockup-e-links">
+                      <div class="mockup-e-link"></div>
+                      <div class="mockup-e-link"></div>
+                      <div class="mockup-e-link"></div>
+                    </div>
+                  </div>
+                  <div class="mockup-e-hero">
+                    <div class="mockup-e-badge"></div>
+                    <div class="mockup-e-title"></div>
+                    <div class="mockup-e-img"></div>
+                  </div>
+                  <div class="mockup-e-grid">
+                    <div class="mockup-e-card"><div class="mockup-e-card-img"></div></div>
+                    <div class="mockup-e-card"><div class="mockup-e-card-img"></div></div>
+                    <div class="mockup-e-card"><div class="mockup-e-card-img"></div></div>
+                    <div class="mockup-e-card"><div class="mockup-e-card-img"></div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <div class="portfolio-tags">
+              <span class="portfolio-tag">E-Commerce</span>
+              <span class="portfolio-tag">Responsive Design</span>
+              <span class="portfolio-tag">API Integration</span>
+            </div>
+            <h3>Restaurant Website & Online Ordering System</h3>
+            <p>A modern restaurant website developed to establish an online presence and enable seamless digital food ordering. The platform includes a clean menu experience, responsive design, and customer-friendly ordering flow.</p>
+            
+            <div class="portfolio-features">
+              <h4>Key Deliverables:</h4>
+              <ul class="features-list">
+                <li><i class="ri-checkbox-circle-fill"></i> Online Food Ordering</li>
+                <li><i class="ri-checkbox-circle-fill"></i> Responsive Design</li>
+                <li><i class="ri-checkbox-circle-fill"></i> Menu Management</li>
+                <li><i class="ri-checkbox-circle-fill"></i> API Integration</li>
+                <li><i class="ri-checkbox-circle-fill"></i> Mobile Optimization</li>
+              </ul>
+            </div>
+
+            <div class="portfolio-tech-stack">
+              <span class="tech-badge">Vanilla JS</span>
+              <span class="tech-badge">TailwindCSS</span>
+              <span class="tech-badge">Web3Forms</span>
+              <span class="tech-badge">JSON API</span>
+            </div>
+
+            <div class="portfolio-actions">
+              <a href="connect.html" target="_blank" class="btn btn-primary">Get Similar Website</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+
+    </div>
+  </section>
+
+
+
+  <!-- FAQ SECTION -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge">Common Questions</span>
+        <h2>Frequently Asked Questions</h2>
+        <p>Everything you need to know about timelines, pricing, revisions, and ongoing support before starting your project with AuroCraft.</p>
+      </div>
+      
+      <div class="faq-container reveal">
+        <!-- FAQ 1 -->
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>How long does it take to complete a website?</h3>
+            <div class="faq-toggle-icon"><i class="ri-add-line"></i></div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Most projects are completed within 2–6 weeks, depending on the scope, features, and content requirements.
+            </div>
+          </div>
+        </div>
+        
+        <!-- FAQ 2 -->
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>How much does a website cost?</h3>
+            <div class="faq-toggle-icon"><i class="ri-add-line"></i></div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Pricing varies based on your requirements. Contact us for a custom quote tailored to your business goals.
+            </div>
+          </div>
+        </div>
+        
+        <!-- FAQ 3 -->
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>Will my website work on mobile devices?</h3>
+            <div class="faq-toggle-icon"><i class="ri-add-line"></i></div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Yes. Every website we build is fully responsive and optimized for desktop, tablet, and mobile devices.
+            </div>
+          </div>
+        </div>
+        
+        <!-- FAQ 4 -->
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>How many revisions are included?</h3>
+            <div class="faq-toggle-icon"><i class="ri-add-line"></i></div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              We include multiple revision rounds during the design phase to ensure the final website meets your expectations.
+            </div>
+          </div>
+        </div>
+        
+        <!-- FAQ 5 -->
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>Do you provide support after the website is launched?</h3>
+            <div class="faq-toggle-icon"><i class="ri-add-line"></i></div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Yes. We offer post-launch support, maintenance, updates, and technical assistance to keep your website running smoothly.
+            </div>
+          </div>
+      </div>
+      
+      <!-- Ask a Question Call-to-Action -->
+      <div style="text-align: center; margin-top: 4.5rem;" class="reveal">
+        <p style="color: var(--text-secondary); margin-bottom: 1.5rem; font-size: 1.05rem;">Still have questions? Can't find the answers you need?</p>
+        <a href="ask-question.html" target="_blank" class="btn btn-secondary" id="faq-ask-cta">
+          Ask a Question <i class="ri-question-line"></i>
+        </a>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        
+        <!-- Col 1: Company Description & Contact -->
+        <div class="footer-logo-desc">
+          <a href="#hero" class="logo" style="margin-bottom: 1.25rem;">
+            <div class="logo-icon"></div>
+            <span>AuroCraft<span class="gradient-text">.</span></span>
+          </a>
+          <p style="margin-bottom: 1.5rem; line-height: 1.6; color: var(--text-secondary);">We build beautiful, fast, and conversion-focused websites. Designed with care, developed with precision, and optimized to help your business grow online.</p>
+          <div style="display: flex; flex-direction: column; gap: 0.75rem; font-size: 0.95rem;">
+            <a href="mailto:aurocraft10@gmail.com" class="footer-contact-link">
+              <i class="ri-mail-line" style="margin-right: 0.65rem; color: var(--accent-purple); font-size: 1.1rem;"></i> aurocraft10@gmail.com
+            </a>
+            <a href="https://wa.me/917548803024" target="_blank" class="footer-contact-link">
+              <i class="ri-whatsapp-line" style="margin-right: 0.65rem; color: #25d366; font-size: 1.1rem;"></i> WhatsApp Chat
+            </a>
+            <a href="tel:+917548803024" class="footer-contact-link">
+              <i class="ri-phone-line" style="margin-right: 0.65rem; color: var(--accent-cyan); font-size: 1.1rem;"></i> +91 75488 03024
+            </a>
+          </div>
+        </div>
+        
+        <!-- Col 2: Services -->
+        <div class="footer-nav-col">
+          <h4>Services</h4>
+          <ul class="footer-links-list">
+            <li class="footer-link"><a href="#services">Web Design</a></li>
+            <li class="footer-link"><a href="#services">Full-Stack Development</a></li>
+            <li class="footer-link"><a href="#services">SaaS Development</a></li>
+            <li class="footer-link"><a href="#services">E-Commerce Stores</a></li>
+            <li class="footer-link"><a href="#services">SEO Optimization</a></li>
+          </ul>
+        </div>
+        
+        <!-- Col 3: Resources -->
+        <div class="footer-nav-col">
+          <h4>Resources</h4>
+          <ul class="footer-links-list">
+            <li class="footer-link"><a href="#process">Our Process</a></li>
+            <li class="footer-link"><a href="#portfolio">Portfolio</a></li>
+            <li class="footer-link"><a href="#faq">FAQ</a></li>
+            <li class="footer-link"><a href="connect.html" target="_blank">Contact</a></li>
+          </ul>
+        </div>
+        
+        <!-- Col 4: Location -->
+        <div class="footer-nav-col">
+          <h4>Location</h4>
+          <ul class="footer-links-list">
+            <li class="footer-link" style="color: var(--text-secondary); display: inline-flex; align-items: center;">
+              <i class="ri-map-pin-line" style="margin-right: 0.65rem; color: var(--accent-cyan); font-size: 1.1rem;"></i> Remote, Worldwide
+            </li>
+          </ul>
+        </div>
+        
+      </div>
+      
+      <!-- Bottom bar -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 AuroCraft. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>

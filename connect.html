@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connect | AuroCraft Digital</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Connect with AuroCraft Digital to initiate your custom website build phase. Fill out our 3-step project brief.">
+  <meta name="robots" content="noindex, nofollow">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='url(%23g)'/><defs><linearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'><stop offset='0%25' stop-color='%238b5cf6'/><stop offset='100%25' stop-color='%2306b6d4'/></linearGradient></defs><polygon points='30,25 70,25 50,75' fill='%23fff'/></svg>">
+  
+  <!-- Icon Fonts -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Specific styles for the connect page layout */
+    .connect-page-main {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 100px 0 60px 0;
+      position: relative;
+      background-color: var(--bg-primary);
+      overflow: hidden;
+    }
+    .connect-back-btn {
+      position: absolute;
+      top: 40px;
+      left: 40px;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: var(--font-heading);
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      transition: var(--transition-fast);
+      z-index: 100;
+      padding: 0.5rem 1rem;
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+    }
+    .connect-back-btn:hover {
+      color: #fff;
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.2);
+      transform: translateX(-4px);
+    }
+    @media (max-width: 768px) {
+      .connect-back-btn {
+        top: 20px;
+        left: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background particles and glow -->
+  <div class="connect-page-main">
+    <canvas class="hero-canvas" id="hero-canvas"></canvas>
+    <div class="hero-glow-1"></div>
+    <div class="hero-glow-2"></div>
+
+    <a href="index.html" class="connect-back-btn">
+      <i class="ri-arrow-left-line"></i> Back to Home
+    </a>
+
+    <div class="container" style="position: relative; z-index: 10;">
+      <div class="contact-container">
+        
+        <div class="section-header reveal active" style="margin-bottom: 3rem;">
+          <span class="badge">Start Project</span>
+          <h2>Initiate Your Build Phase</h2>
+          <p>Tell us about your brand goals & requirements. Fill out our 3-step brief questionnaire to receive a custom digital roadmap proposal within 24 hours.</p>
+        </div>
+
+        <div class="contact-card glass-card reveal active">
+          
+          <!-- Steps Tracker -->
+          <div class="form-steps-nav">
+            <div class="form-step-progress" id="form-progress"></div>
+            
+            <div class="step-indicator active" data-step="1" role="button">
+              <div class="step-number">1</div>
+              <span class="step-label">Concept</span>
+            </div>
+            <div class="step-indicator" data-step="2" role="button">
+              <div class="step-number">2</div>
+              <span class="step-label">Details</span>
+            </div>
+            <div class="step-indicator" data-step="3" role="button">
+              <div class="step-number">3</div>
+              <span class="step-label">Contact</span>
+            </div>
+          </div>
+          
+          <!-- Form -->
+          <form id="project-form" novalidate>
+            
+            <!-- Step 1 Panel: Concept -->
+            <div class="form-step-panel active" data-step="1">
+              <div class="form-group">
+                <label for="concept-type">What type of project are we building?</label>
+                <select class="form-select" id="concept-type">
+                  <option value="Landing Page">Landing Page</option>
+                  <option value="Corporate Website">Corporate Website</option>
+                  <option value="SaaS Platform">SaaS / Web Application</option>
+                  <option value="E-Commerce Store">E-Commerce Storefront</option>
+                  <option value="Custom Project">Other Custom Build</option>
+                </select>
+              </div>
+              
+              <div class="form-group">
+                <label for="concept-scale">Scale of Website (Pages/Screens)</label>
+                <select class="form-select" id="concept-scale">
+                  <option value="1 Page (Single Landing Page)">1 Page (Single Landing Page)</option>
+                  <option value="2-5 Pages">2 - 5 Pages</option>
+                  <option value="5-10 Pages">5 - 10 Pages</option>
+                  <option value="10+ Pages">10+ Pages / Screens</option>
+                </select>
+              </div>
+            </div>
+            
+            <!-- Step 2 Panel: Details -->
+            <div class="form-step-panel" data-step="2">
+              <div class="form-group">
+                <label for="details-timeline">What is your ideal launch timeline?</label>
+                <select class="form-select" id="details-timeline">
+                  <option value="ASAP (Expedited)">ASAP / Emergency (Expedited)</option>
+                  <option value="3-4 Weeks">3 - 4 Weeks (Standard)</option>
+                  <option value="1-2 Months">1 - 2 Months</option>
+                  <option value="Flexible">Flexible / Ongoing</option>
+                </select>
+              </div>
+              
+              <div class="form-group">
+                <label for="details-budget">Your Budget Range</label>
+                <select class="form-select" id="details-budget">
+                  <option value="Under $500">Under $500</option>
+                  <option value="$500 - $1,500">$500 - $1,500</option>
+                  <option value="$1,500 - $3,000">$1,500 - $3,000</option>
+                  <option value="$3,000 - $5,000">$3,000 - $5,000</option>
+                  <option value="$5,000+">$5,000+ (Enterprise)</option>
+                </select>
+              </div>
+              
+              <div class="form-group">
+                <label for="details-notes">Tell us about your brand goals & requirements *</label>
+                <textarea class="form-textarea" id="details-notes" placeholder="E.g., We need a portfolio site with an integrated booking calendar and user login portal..." required></textarea>
+              </div>
+            </div>
+            
+            <!-- Step 3 Panel: Contact -->
+            <div class="form-step-panel" data-step="3">
+              <div class="form-group-row">
+                <div class="form-group">
+                  <label for="contact-name">Full Name *</label>
+                  <input type="text" class="form-input" id="contact-name" placeholder="John Doe" required>
+                </div>
+                <div class="form-group">
+                  <label for="contact-email">Email Address *</label>
+                  <input type="email" class="form-input" id="contact-email" placeholder="john@company.com" required>
+                </div>
+              </div>
+              
+              <div class="form-group">
+                <label for="contact-company">Company Name (Optional)</label>
+                <input type="text" class="form-input" id="contact-company" placeholder="Zenith Technologies">
+              </div>
+            </div>
+            
+            <!-- Form Navigation Controls -->
+            <div class="form-navigation">
+              <button type="button" class="btn btn-secondary" id="form-prev-btn" style="visibility: hidden;">
+                <i class="ri-arrow-left-line"></i> Back
+              </button>
+              <button type="button" class="btn btn-primary" id="form-next-btn">
+                Next Step <i class="ri-arrow-right-line"></i>
+              </button>
+            </div>
+            
+          </form>
+          
+          <!-- Success Screen -->
+          <div class="form-success-message" id="form-success" style="display: none;">
+            <div class="success-icon"><i class="ri-checkbox-circle-fill"></i></div>
+            <h3>Project Proposal Received!</h3>
+            <p>Thank you for submitting your project specs. We have compiled your brief and a lead architect will email you within 24 hours with a custom roadmap proposal.</p>
+          </div>
+          
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>

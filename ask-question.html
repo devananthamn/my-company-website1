@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ask Us Anything | AuroCraft Digital</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Have a question about web design, development, timelines, or our services? Send us your question and we'll reply via email within 24 hours.">
+  <meta name="robots" content="noindex, nofollow">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='url(%23g)'/><defs><linearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'><stop offset='0%25' stop-color='%238b5cf6'/><stop offset='100%25' stop-color='%2306b6d4'/></linearGradient></defs><polygon points='30,25 70,25 50,75' fill='%23fff'/></svg>">
+  
+  <!-- Icon Fonts -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+  
+  <style>
+    /* Specific styles for the Ask page layout */
+    .ask-page-main {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 120px 0 80px 0;
+      position: relative;
+      background-color: var(--bg-primary);
+      overflow: hidden;
+    }
+    .connect-back-btn {
+      position: absolute;
+      top: 40px;
+      left: 40px;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: var(--font-heading);
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      transition: var(--transition-fast);
+      z-index: 100;
+      padding: 0.5rem 1rem;
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+    }
+    .connect-back-btn:hover {
+      color: #fff;
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.2);
+      transform: translateX(-4px);
+    }
+    .ask-container-box {
+      max-width: 1000px;
+      margin: 0 auto;
+      width: 100%;
+    }
+    .ask-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 5rem;
+      align-items: flex-start;
+      width: 100%;
+    }
+    .ask-info {
+      padding-top: 1rem;
+    }
+    .ask-info-list {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+    .ask-info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1.25rem;
+    }
+    .ask-info-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: rgba(6, 182, 212, 0.06);
+      border: 1px solid rgba(6, 182, 212, 0.15);
+      color: var(--accent-cyan);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      flex-shrink: 0;
+    }
+    .ask-info-item:nth-child(even) .ask-info-icon {
+      background: rgba(139, 92, 246, 0.06);
+      border-color: rgba(139, 92, 246, 0.15);
+      color: var(--accent-purple);
+    }
+    .ask-info-text h3 {
+      font-family: var(--font-heading);
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 0.35rem;
+    }
+    .ask-info-text p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.5;
+      margin-bottom: 0;
+    }
+    .ask-card {
+      padding: 3.5rem;
+    }
+    
+    .ask-hero-title {
+      font-family: var(--font-heading);
+      font-size: 3.5rem;
+      font-weight: 800;
+      line-height: 1.1;
+      margin-bottom: 1.5rem;
+      letter-spacing: -0.02em;
+      background: var(--gradient-text);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .ask-section-title {
+      font-family: var(--font-heading);
+      font-size: 2.2rem;
+      font-weight: 800;
+      margin-bottom: 1.25rem;
+      line-height: 1.25;
+    }
+    
+    /* HoneyPot Spam Protection hidden field */
+    .hp-field {
+      display: none;
+    }
+
+    @media (max-width: 992px) {
+      .ask-grid {
+        grid-template-columns: 1fr;
+        gap: 4rem;
+      }
+      .ask-info {
+        text-align: center;
+      }
+      .ask-info p {
+        margin-bottom: 2.5rem;
+      }
+      .ask-info-list {
+        align-items: stretch;
+      }
+      .ask-info-item {
+        text-align: left;
+      }
+      .ask-card {
+        padding: 2.5rem;
+      }
+    }
+    @media (max-width: 768px) {
+      .connect-back-btn {
+        top: 20px;
+        left: 20px;
+      }
+      .ask-page-main {
+        padding-top: 100px;
+      }
+      .ask-hero-title {
+        font-size: 2.25rem;
+      }
+      .ask-section-title {
+        font-size: 1.6rem;
+      }
+    }
+    @media (max-width: 480px) {
+      .ask-card {
+        padding: 1.5rem;
+      }
+      .ask-info-item {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 0.75rem;
+      }
+      .ask-info-icon {
+        margin: 0 auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="ask-page-main">
+    <!-- Particles -->
+    <canvas class="hero-canvas" id="hero-canvas"></canvas>
+    <div class="hero-glow-1"></div>
+    <div class="hero-glow-2"></div>
+
+    <a href="index.html" class="connect-back-btn">
+      <i class="ri-arrow-left-line"></i> Back to Home
+    </a>
+
+    <div class="container" style="position: relative; z-index: 10;">
+      <div class="ask-container-box">
+        
+        <!-- Hero Section -->
+        <div class="reveal active" style="text-align: center; margin-bottom: 5rem;">
+          <span class="badge">Support</span>
+          <h1 class="ask-hero-title">Ask Us Anything</h1>
+          <p style="color: var(--text-secondary); font-size: 1.1rem; line-height: 1.6; max-width: 700px; margin: 0 auto;">Have a question about your project, pricing, timelines, or our services? Send us your question and we'll get back to you via email within 24 hours.</p>
+        </div>
+
+        <div class="ask-grid">
+          
+          <!-- Left Col: Get Answers from Web Specialists -->
+          <div class="ask-info reveal active">
+            <h2 class="ask-section-title">Get Answers from Web Specialists</h2>
+            <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.6; margin-bottom: 3rem;">Have questions about your digital concept, design phase, budget estimates, or site performance? Ask us anything, and our senior engineering and design team will respond directly to your inbox with clear guidance within 24 hours.</p>
+            
+            <div class="ask-info-list">
+              <!-- Item 1 -->
+              <div class="ask-info-item">
+                <div class="ask-info-icon"><i class="ri-lightbulb-line"></i></div>
+                <div class="ask-info-text">
+                  <h3>Get Expert Guidance</h3>
+                  <p>Talk directly with senior designers and engineers to validate your project ideas before writing a single line of code.</p>
+                </div>
+              </div>
+              
+              <!-- Item 2 -->
+              <div class="ask-info-item">
+                <div class="ask-info-icon"><i class="ri-money-dollar-circle-line"></i></div>
+                <div class="ask-info-text">
+                  <h3>Transparent Pricing & Timelines</h3>
+                  <p>Receive clear, straightforward breakdowns of budgets, project phases, and delivery schedules tailored to your business goals.</p>
+                </div>
+              </div>
+              
+              <!-- Item 3 -->
+              <div class="ask-info-item">
+                <div class="ask-info-icon"><i class="ri-compass-3-line"></i></div>
+                <div class="ask-info-text">
+                  <h3>Strategic Tech Decisions</h3>
+                  <p>We help you identify the best platform—whether it's a high-performance React application, a seamless e-commerce store, or a flexible CMS—to suit your growth.</p>
+                </div>
+              </div>
+              
+              <!-- Item 4 -->
+              <div class="ask-info-item">
+                <div class="ask-info-icon"><i class="ri-heart-line"></i></div>
+                <div class="ask-info-text">
+                  <h3>Completely Obligation-Free</h3>
+                  <p>Enjoy a 100% free consultation. Get the answers you need with zero sales pressure, commitment, or strings attached.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Right Col: Form -->
+          <div class="ask-card glass-card reveal active">
+            
+            <form id="question-form" novalidate>
+              
+              <!-- Name -->
+              <div class="form-group">
+                <label for="ask-name">Full Name *</label>
+                <input type="text" class="form-input" id="ask-name" placeholder="John Doe" required>
+              </div>
+              
+              <!-- Email -->
+              <div class="form-group">
+                <label for="ask-email">Email Address *</label>
+                <input type="email" class="form-input" id="ask-email" placeholder="john@company.com" required>
+              </div>
+              
+              <!-- Company -->
+              <div class="form-group">
+                <label for="ask-company">Company Name (Optional)</label>
+                <input type="text" class="form-input" id="ask-company" placeholder="Zenith Technologies">
+              </div>
+              
+              <!-- Subject -->
+              <div class="form-group">
+                <label for="ask-subject">Subject *</label>
+                <input type="text" class="form-input" id="ask-subject" placeholder="E.g., E-Commerce Staging Timeline" required>
+              </div>
+              
+              <!-- Question -->
+              <div class="form-group">
+                <label for="ask-question">Your Question *</label>
+                <textarea class="form-textarea" id="ask-question" placeholder="Write your question here..." required></textarea>
+              </div>
+              
+              <!-- HoneyPot Spam Protection hidden field -->
+              <div class="hp-field">
+                <label for="ask-honeypot">Leave empty if human</label>
+                <input type="text" id="ask-honeypot" tabindex="-1" autocomplete="off">
+              </div>
+              
+              <!-- Error message box -->
+              <div id="ask-error-msg" style="display: none; color: #ef4444; font-size: 0.9rem; margin-top: 1rem; text-align: center;"></div>
+              
+              <!-- Submit Button -->
+              <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1.5rem;" id="ask-submit-btn">
+                Send Question <i class="ri-send-plane-line"></i>
+              </button>
+              
+            </form>
+            
+            <!-- Success Screen -->
+            <div class="form-success-message" id="ask-success" style="display: none;">
+              <div class="success-icon"><i class="ri-checkbox-circle-fill"></i></div>
+              <h3>Question Sent Successfully!</h3>
+              <p>Thank you for reaching out! We've received your question and will respond to your email as soon as possible.</p>
+            </div>
+            
+          </div>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+  <script>
+    // Specific script inside page for form submissions
+    document.addEventListener('DOMContentLoaded', () => {
+      // API Key configuration. Users can obtain a free key at https://web3forms.com
+      // Once configured, inquiries are sent to aurocraft10@gmail.com with spam protection
+      const WEB3FORMS_ACCESS_KEY = '4fb14f7a-ea88-4054-bf20-2219ea8d1909';
+
+      const askForm = document.getElementById('question-form');
+      const submitBtn = document.getElementById('ask-submit-btn');
+      const successMsg = document.getElementById('ask-success');
+      const errorMsg = document.getElementById('ask-error-msg');
+      
+      if (askForm) {
+        askForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          
+          const nameInput = document.getElementById('ask-name');
+          const emailInput = document.getElementById('ask-email');
+          const companyInput = document.getElementById('ask-company');
+          const subjectInput = document.getElementById('ask-subject');
+          const questionInput = document.getElementById('ask-question');
+          const honeypot = document.getElementById('ask-honeypot');
+          
+          let isValid = true;
+          errorMsg.style.display = 'none';
+          
+          // Clear previous errors
+          [nameInput, emailInput, subjectInput, questionInput].forEach(input => {
+            input.style.borderColor = '';
+          });
+          
+          // Spam protection validation
+          if (honeypot.value) {
+            console.warn("Spam submission blocked!");
+            // Pretend it succeeded to confuse the spam bot
+            askForm.style.display = 'none';
+            successMsg.style.display = 'block';
+            return;
+          }
+          
+          // Inputs validation
+          if (!nameInput.value.trim()) {
+            nameInput.style.borderColor = '#ef4444';
+            isValid = false;
+          }
+          
+          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+          if (!emailInput.value.trim() || !emailRegex.test(emailInput.value)) {
+            emailInput.style.borderColor = '#ef4444';
+            isValid = false;
+          }
+          
+          if (!subjectInput.value.trim()) {
+            subjectInput.style.borderColor = '#ef4444';
+            isValid = false;
+          }
+          
+          if (!questionInput.value.trim()) {
+            questionInput.style.borderColor = '#ef4444';
+            isValid = false;
+          }
+          
+          if (!isValid) return;
+          
+          // Trigger Submission UI State
+          submitBtn.disabled = true;
+          const originalBtnHTML = submitBtn.innerHTML;
+          submitBtn.innerHTML = `<i class="ri-loader-4-line ri-spin"></i> Sending...`;
+          
+          // Web3Forms Payload
+          const payload = {
+            access_key: WEB3FORMS_ACCESS_KEY,
+            name: nameInput.value.trim(),
+            email: emailInput.value.trim(),
+            company: companyInput.value.trim() || 'N/A',
+            subject: `[AuroCraft Question] ${subjectInput.value.trim()}`,
+            message: questionInput.value.trim(),
+            from_name: 'AuroCraft Digital Support',
+            replyto: emailInput.value.trim()
+          };
+
+          // Check if we should run in live mode or simulated mode
+          const isSimulated = !WEB3FORMS_ACCESS_KEY || WEB3FORMS_ACCESS_KEY.startsWith('YOUR_');
+
+          if (isSimulated) {
+            console.log("Web3Forms Key not set. Running in Simulation Mode.");
+            setTimeout(() => {
+              askForm.style.display = 'none';
+              successMsg.style.display = 'block';
+            }, 1200);
+          } else {
+            try {
+              const response = await fetch('https://api.web3forms.com/submit', {
+                method: 'POST',
+                headers: {
+                  'Content-Type': 'application/json',
+                  'Accept': 'application/json'
+                },
+                body: JSON.stringify(payload)
+              });
+
+              const result = await response.json();
+
+              if (response.status === 200 && result.success) {
+                askForm.style.display = 'none';
+                successMsg.style.display = 'block';
+              } else {
+                throw new Error(result.message || 'Submission failed.');
+              }
+            } catch (err) {
+              console.error("Submission error:", err);
+              submitBtn.disabled = false;
+              submitBtn.innerHTML = originalBtnHTML;
+              errorMsg.textContent = `Oops! Something went wrong. ${err.message || 'Please try again.'}`;
+              errorMsg.style.display = 'block';
+            }
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>
